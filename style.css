@@ -1,0 +1,76 @@
+body {
+
+  
+    background-color: #f7f7f7;
+     margin: 50px;
+}
+
+
+
+
+
+td {
+    width: 120px;
+    height: 80px;
+ 
+}
+
+/* HEX */
+.box1 {
+    background-color: #FF6F61;
+}
+
+/* RGB */
+.box2 {
+    background-color: rgb(106, 90, 205);
+}
+
+/* HSL */
+.box3 {
+    background-color: hsl(90, 40%, 50%);
+}
+
+/* HEX */
+.box4 {
+    background-color: #F7CAC9;
+}
+
+/* RGB */
+.box5 {
+    background-color: rgb(137, 166, 206);
+}
+
+/* HSL */
+.box6 {
+    background-color: hsl(300, 40%, 60%);
+}
+
+/* HEX */
+.box7 {
+    background-color: #8B4C4C;
+}
+
+/* RGB */
+.box8 {
+    background-color: rgb(0, 150, 136);
+}
+
+/* HSL */
+.box9 {
+    background-color: hsl(45, 90%, 60%);
+}
+
+/* HEX */
+.box10 {
+    background-color: #E34234;
+}
+
+/* RGB */
+.box11 {
+    background-color: rgb(64, 224, 208);
+}
+
+/* HSL */
+.box12 {
+    background-color: hsl(240, 50%, 50%);
+}
